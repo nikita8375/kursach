@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css" />
+  <title>Document</title>
+  
+<style>
+    .hidden{
+        display: none;
+    }
+</style>
+</head>
+
+
+<body>
+  <!-- Шапка сайта (Header) -->
+   <div>
+      <img src="./image/head2.png" style="width: 100%; margin-bottom: -10px;"  >
+    </div>
+  <header class="header">
+   
+    <div class="logo">
+      <!-- Логотип магазина - пока просто текст, позже можно заменить на изображение -->
+        <h1 style="font-family: 'Times New Roman', Times, serif;">Mecha<span style="color: #999999;">Light</span></h1>
+    </div>
+
+    <nav class="navigation">
+      <!-- Навигационное меню -->
+      <ul class="menu">
+        <li><a href="./home.html"><h3 style="font-family: 'Times New Roman', Times, serif;">Главная</h3></a></li>
+        <li><a href="#"><h3 style="font-family: 'Times New Roman', Times, serif;">регистрация</h3></a></li>
+        <li><a href="./o nas.html"><h3 style="font-family: 'Times New Roman', Times, serif;">О нас</h3></a></li>
+        <li><a href="./kontacts.html"><h3 style="font-family: 'Times New Roman', Times, serif;">Контакты</h3></a></li>
+      </ul>
+    </nav>
+
+
+  </header>
+
+  <!-- Основное содержимое страницы (Main Content) -->
+  <main class="main-content">
+        <div id="loginForm" class="form">
+        <h2>Вход</h2>
+        <input type="email" id="liginEmail" placeholder="Email">
+        <input type="password" id="liginPass" placeholder="Пароль">
+        <button onclick="Login()">войти</button>
+        <button onclick="showReg()">не авторизованны? Регистрация здесь</button>
+    </div>
+
+    <div id="regForm" class="form hidden">
+        <h2>Регистрация</h2>
+        <input type="text" id="regName" placeholder="имя пользователя">
+        <input type="email" id="regEmail" placeholder="Email">
+        <input type="password" id="regPass" placeholder="Пароль">
+        <button onclick="register()">войти</button>
+        <button onclick="showLogin()">Уже зарегистрированы? Вход здесь</button>
+    </div>
+
+    <script src="reg.js"></script>
+  </main>
+
+  <!-- Подвал сайта (Footer) -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>© 2022 MechaLight - Магазин изделий из металла</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
